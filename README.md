@@ -1,5 +1,12 @@
 # Sistem Pengolahan Sinyal (SPS) — Studi Kasus D2
 
+CRAFFTY HANA MARSHALLYA CHANDRA (2042251054)
+Mata Kuliah: Sistem Pengolahan Sinyal
+Departemen: Teknik Instrumentasi
+Fakultas: Fakultas Vokasi
+Institusi: Institut Teknologi Sepuluh Nopember
+Tahun Akademik: 2026
+
 Repositori ini mendokumentasikan pipeline analisis data *electronic nose* pada 12 potongan daging sapi. Proyek mencakup audit data, preprocessing, FIR/konvolusi, perbandingan filter, DFT/FFT, implementasi Python–Rust, laporan LaTeX, dan dashboard Streamlit.
 
 ## Isi repositori
