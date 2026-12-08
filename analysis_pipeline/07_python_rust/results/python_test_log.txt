@@ -1,0 +1,17 @@
+test_add (test_sps.TestSPS.test_add) ... ok
+test_convolution_commutative (test_sps.TestSPS.test_convolution_commutative) ... ok
+test_convolution_manual (test_sps.TestSPS.test_convolution_manual) ... ok
+test_dft_idft_roundtrip (test_sps.TestSPS.test_dft_idft_roundtrip) ... ok
+test_empty_convolution (test_sps.TestSPS.test_empty_convolution) ... ok
+test_finite_guard (test_sps.TestSPS.test_finite_guard) ... ok
+test_fir_causal (test_sps.TestSPS.test_fir_causal) ... ok
+test_impulse_identity (test_sps.TestSPS.test_impulse_identity) ... ok
+test_length_guard (test_sps.TestSPS.test_length_guard) ... ok
+test_multiply (test_sps.TestSPS.test_multiply) ... ok
+test_parseval (test_sps.TestSPS.test_parseval) ... ok
+test_subtract (test_sps.TestSPS.test_subtract) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.010s
+
+OK

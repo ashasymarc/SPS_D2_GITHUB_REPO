@@ -1,0 +1,17 @@
+{
+  "N": 64,
+  "direct_DFT_vs_numpy_FFT_max_abs_error": 3.354012238663397e-13,
+  "FFT_IDFT_roundtrip_max_abs_error": 3.692639165456277e-16,
+  "Parseval_time_energy": 64.9022837228384,
+  "Parseval_frequency_energy": 64.9022837228384,
+  "Parseval_relative_error": 0.0,
+  "D2_sampling_interval_min": 1,
+  "sampling_frequency_samples_per_min": 1,
+  "sampling_frequency_Hz": 0.016666666666666666,
+  "Nyquist_cycles_per_min": 0.5,
+  "Nyquist_Hz": 0.008333333333333333,
+  "frequency_resolution_cycles_per_min": 0.00045045045045045046,
+  "frequency_resolution_Hz": 7.507507507507507e-06,
+  "time_span_min": 2219,
+  "DFT_interval_min": 2220
+}

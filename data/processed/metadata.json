@@ -1,0 +1,103 @@
+{
+  "source_file": "Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx",
+  "number_of_cuts": 12,
+  "sensor_channels": [
+    "MQ135",
+    "MQ136",
+    "MQ137",
+    "MQ138",
+    "MQ2",
+    "MQ3",
+    "MQ4",
+    "MQ5",
+    "MQ6",
+    "MQ8",
+    "MQ9"
+  ],
+  "files": [
+    {
+      "sheet": "1.Inside-Outside",
+      "cut": "Inside-Outside",
+      "filename": "inside_outside.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "2.Round",
+      "cut": "Round",
+      "filename": "round.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "3.Top_Sirloin",
+      "cut": "Top Sirloin",
+      "filename": "top_sirloin.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "4.Tenderloin",
+      "cut": "Tenderloin",
+      "filename": "tenderloin.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "5.Flap_meat",
+      "cut": "Flap meat",
+      "filename": "flap_meat.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "6.Striploin",
+      "cut": "Striploin",
+      "filename": "striploin.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "7.Rib_eye",
+      "cut": "Rib eye",
+      "filename": "rib_eye.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "8.Skirt_meat",
+      "cut": "Skirt meat",
+      "filename": "skirt_meat.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "9.Brisket",
+      "cut": "Brisket",
+      "filename": "brisket.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "10.Clod_Chuck",
+      "cut": "Clod Chuck",
+      "filename": "clod_chuck.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "11.Shin",
+      "cut": "Shin",
+      "filename": "shin.csv",
+      "rows": 2220,
+      "columns": 16
+    },
+    {
+      "sheet": "12.Fat",
+      "cut": "Fat",
+      "filename": "fat.csv",
+      "rows": 2220,
+      "columns": 16
+    }
+  ]
+}

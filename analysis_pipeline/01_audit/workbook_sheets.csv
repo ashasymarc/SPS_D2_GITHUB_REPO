@@ -1,0 +1,16 @@
+﻿dataset,file,sheet,rows,columns
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,1.Inside-Outside,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,2.Round,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,3.Top_Sirloin,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,4.Tenderloin,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,5.Flap_meat,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,6.Striploin,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,7.Rib_eye,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,8.Skirt_meat,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,9.Brisket,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,10.Clod_Chuck,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,11.Shin,2221,14
+Dataset for electronic nose from various beef cuts,Datasets/Dataset for electronic nose from various beef cuts/e-nose_dataset_12_beef_cuts.xlsx,12.Fat,2221,14
+Multi-Task Spiking Neural Network for Simultaneous Vapor Recognition and Concentration Estimation,Datasets/Multi-Task Spiking Neural Network for Simultaneous Vapor Recognition and Concentration Estimation/Multi-Task Spiking Neural Network for Simultaneous Vapor Recognition and Concentration Estimation.xlsx,Raw Data,3802,56
+Staircase thermal modulation artificial OB dataset,Datasets/Staircase thermal modulation artificial OB dataset/data.xlsx,Sheet1,99,450
+Staircase thermal modulation artificial OB dataset,Datasets/Staircase thermal modulation artificial OB dataset/label.xlsx,Sheet1,99,1

@@ -1,0 +1,41 @@
+{
+  "channels": 132,
+  "methods": 4,
+  "samples_per_channel": 2220,
+  "common_interior_samples": 2140,
+  "sampling_interval_seconds": 60,
+  "summary": [
+    {
+      "Method": "FIR15_delay_compensated",
+      "Mean_roughness_ratio": 0.1252660847827281,
+      "Median_roughness_ratio": 0.11774170870827591,
+      "Mean_roughness_reduction_pct": 87.4733915217272,
+      "Mean_RMS_change_pct": -0.0275255864686727,
+      "Mean_residual_RMS": 0.29534684585337057
+    },
+    {
+      "Method": "Gaussian_sigma10",
+      "Mean_roughness_ratio": 0.068051310583922,
+      "Median_roughness_ratio": 0.0548999023243682,
+      "Mean_roughness_reduction_pct": 93.19486894160781,
+      "Mean_RMS_change_pct": -0.03337843560694335,
+      "Mean_residual_RMS": 0.32342177938909666
+    },
+    {
+      "Method": "MA15_centered",
+      "Mean_roughness_ratio": 0.1252660847827281,
+      "Median_roughness_ratio": 0.11774170870827591,
+      "Mean_roughness_reduction_pct": 87.4733915217272,
+      "Mean_RMS_change_pct": -0.0275255864686727,
+      "Mean_residual_RMS": 0.29534684585337057
+    },
+    {
+      "Method": "MA61_centered",
+      "Mean_roughness_ratio": 0.05972954373475281,
+      "Median_roughness_ratio": 0.04487687802436856,
+      "Mean_roughness_reduction_pct": 94.02704562652471,
+      "Mean_RMS_change_pct": -0.03268365195591867,
+      "Mean_residual_RMS": 0.37193777463547756
+    }
+  ]
+}

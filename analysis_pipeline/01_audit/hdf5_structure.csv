@@ -1,0 +1,2 @@
+﻿dataset,file,key,shape,dtype
+Mixed explosives dataset,Datasets/Mixed explosives dataset/mixed_explosives_dataset/sensors_data_augmented.h5,dataset_1,"(420, 7, 300)",float64

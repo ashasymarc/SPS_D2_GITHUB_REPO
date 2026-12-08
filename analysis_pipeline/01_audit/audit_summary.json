@@ -1,0 +1,82 @@
+{
+  "archive": "Datasets.zip",
+  "audit_timestamp": "2026-12-07T13:53:49",
+  "archive_file_count": 1335,
+  "archive_uncompressed_bytes": 336579129,
+  "dataset_groups": 8,
+  "dataset_group_summary": [
+    {
+      "dataset": "Calibration chemicals selection for electronic noses based on Silhouette coefficient",
+      "all_files_in_group": 438,
+      "data_files_excluding_macos_metadata": 420,
+      "extensions": {
+        ".txt": 420
+      },
+      "data_size_bytes": 248976965
+    },
+    {
+      "dataset": "Dataset for electronic nose from various beef cuts",
+      "all_files_in_group": 2,
+      "data_files_excluding_macos_metadata": 1,
+      "extensions": {
+        ".xlsx": 1
+      },
+      "data_size_bytes": 2019548
+    },
+    {
+      "dataset": "Mixed explosives dataset",
+      "all_files_in_group": 4,
+      "data_files_excluding_macos_metadata": 2,
+      "extensions": {
+        ".txt": 1,
+        ".h5": 1
+      },
+      "data_size_bytes": 7063199
+    },
+    {
+      "dataset": "MOS-Based Gas and NIR Spectral Sensors Data for Quality Analysis of Fruits and Vegetables",
+      "all_files_in_group": 41,
+      "data_files_excluding_macos_metadata": 40,
+      "extensions": {
+        ".csv": 40
+      },
+      "data_size_bytes": 1651875
+    },
+    {
+      "dataset": "Multi-Task Spiking Neural Network for Simultaneous Vapor Recognition and Concentration Estimation",
+      "all_files_in_group": 2,
+      "data_files_excluding_macos_metadata": 1,
+      "extensions": {
+        ".xlsx": 1
+      },
+      "data_size_bytes": 2258352
+    },
+    {
+      "dataset": "NH3H2 Gas mixture dataset for Electronic Nose system",
+      "all_files_in_group": 2,
+      "data_files_excluding_macos_metadata": 1,
+      "extensions": {
+        ".csv": 1
+      },
+      "data_size_bytes": 3755436
+    },
+    {
+      "dataset": "Staircase thermal modulation artificial OB dataset",
+      "all_files_in_group": 3,
+      "data_files_excluding_macos_metadata": 2,
+      "extensions": {
+        ".xlsx": 2
+      },
+      "data_size_bytes": 634516
+    },
+    {
+      "dataset": "The dataset for pork adulteration from electronic nose system",
+      "all_files_in_group": 843,
+      "data_files_excluding_macos_metadata": 420,
+      "extensions": {
+        ".csv": 420
+      },
+      "data_size_bytes": 1457971
+    }
+  ]
+}

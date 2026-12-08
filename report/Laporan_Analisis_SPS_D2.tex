@@ -1,0 +1,461 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[indonesian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{titlesec}
+
+\definecolor{navy}{RGB}{31,78,121}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,citecolor=navy}
+\setstretch{1.25}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Sistem Pengolahan Sinyal}
+\fancyhead[R]{Studi Kasus D2}
+\fancyfoot[C]{\thepage}
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{navy}}{\thesubsection}{0.7em}{}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\arraystretch}{1.2}
+
+\title{\textbf{\color{navy}LAPORAN ANALISIS SISTEM PENGOLAHAN SINYAL}\\[0.5em]
+\large Studi Kasus D2: Data Electronic Nose pada 12 Potongan Daging Sapi}
+\author{Sistem Pengolahan Sinyal\\Departemen Teknik Instrumentasi}
+\date{2026}
+
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{2.2cm}
+{\Large\bfseries INSTITUT TEKNOLOGI SEPULUH NOPEMBER\par}
+\vspace{0.3cm}
+{\large FAKULTAS VOKASI\\DEPARTEMEN TEKNIK INSTRUMENTASI\par}
+\vspace{2.0cm}
+{\Huge\bfseries\color{navy} LAPORAN ANALISIS\\SISTEM PENGOLAHAN SINYAL\par}
+\vspace{0.8cm}
+{\Large Studi Kasus D2: Data Electronic Nose pada 12 Potongan Daging Sapi\par}
+\vspace{0.5cm}
+{\large Kombinasi Data, Filtering FIR, Analisis DFT/FFT, dan Dashboard Interaktif\par}
+\vfill
+{\large Disusun untuk memenuhi tugas mata kuliah\\
+Sistem Pengolahan Sinyal\par}
+\vspace{1.0cm}
+\begin{tabular}{rl}
+\textbf{Nama} & : Craffty Hana Marshallya Chandra\\
+\textbf{NRP} & : 2042251054\\
+\textbf{Program Studi} & : Teknik Instrumentasi\\
+\textbf{Fakultas} & : Fakultas Vokasi\\
+\textbf{Perguruan Tinggi} & : Institut Teknologi Sepuluh Nopember\\
+\end{tabular}
+\vspace{1.0cm}
+
+{\large Dosen Pengampu:\\
+Ahmad Radhy, S.Si., M.Si.\par}
+\vfill
+{\large Surabaya\\2026\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section*{Ringkasan Eksekutif}
+\addcontentsline{toc}{section}{Ringkasan Eksekutif}
+Laporan ini membahas pengolahan sinyal pada studi kasus D2 berupa data \textit{electronic nose} dari 12 jenis potongan daging sapi. Setiap potongan memiliki 2.220 sampel, 11 kanal sensor gas (MQ135, MQ136, MQ137, MQ138, MQ2, MQ3, MQ4, MQ5, MQ6, MQ8, dan MQ9), serta variabel Minute, TVC, dan Label. Dengan demikian, terdapat 132 kombinasi potongan daging--kanal sensor.
+
+Analisis mencakup pemeriksaan struktur data, perbandingan sinyal mentah dengan tiga metode penghalusan (MA15, MA61, dan Gaussian $\sigma=10$), evaluasi \textit{roughness}, serta analisis spektrum menggunakan FFT satu sisi setelah penghilangan DC, \textit{detrending} linear, dan Hann window. Hasil menunjukkan bahwa MA61 dan Gaussian $\sigma=10$ memberi pengurangan \textit{roughness} rata-rata lebih besar dibanding MA15, sedangkan MA15 menghasilkan residual RMS rata-rata paling kecil. Temuan tersebut tidak saling bertentangan karena kedua metrik mengukur aspek yang berbeda.
+
+Hasil spektral menunjukkan bahwa \textit{filtering} menekan fraksi daya pada pita frekuensi menengah dan tinggi. Namun, karena data diambil setiap satu menit dan sinyal memiliki tren lambat serta transien, puncak FFT harus ditafsirkan sebagai karakteristik temporal, bukan sebagai identifikasi langsung senyawa kimia atau bukti kualitas daging.
+
+Dashboard Streamlit disertakan untuk mengeksplorasi sinyal, membandingkan filter, melihat spektrum, membandingkan kanal dan potongan, serta mengunduh data dan tabel hasil.
+
+\section{Pendahuluan}
+\subsection{Latar Belakang}
+Sistem pengolahan sinyal mempelajari cara merepresentasikan, memodifikasi, dan menganalisis sinyal untuk memperoleh informasi yang relevan. Dalam pengukuran instrumentasi, sinyal sensor dapat mengandung perubahan lambat, transien, variasi cepat, dan komponen yang tidak diinginkan. Karena itu, sinyal perlu diperiksa sebelum dilakukan operasi matematis atau interpretasi domain frekuensi.
+
+Studi kasus D2 menggunakan data \textit{electronic nose} dari berbagai potongan daging sapi. Dataset ini sesuai untuk mempelajari \textit{filtering} dan analisis frekuensi pada sinyal sensor dengan sumbu waktu menit. Materi SPS juga menekankan bahwa sinyal sensor tidak selalu periodik dan bahwa perubahan lambat maupun transien tidak boleh langsung dianggap sebagai \textit{noise}.
+
+\subsection{Tujuan}
+\begin{enumerate}[leftmargin=1.2cm]
+    \item Memeriksa kelengkapan dan struktur 12 dataset potongan daging sapi.
+    \item Mengamati karakteristik sinyal mentah dari 11 kanal sensor.
+    \item Menerapkan dan membandingkan MA15, MA61, dan Gaussian $\sigma=10$.
+    \item Mengevaluasi perubahan \textit{roughness}, residual, dan karakteristik spektral setelah \textit{filtering}.
+    \item Menyajikan hasil melalui dashboard interaktif untuk eksplorasi data.
+\end{enumerate}
+
+\section{Data dan Metodologi}
+\subsection{Sumber dan Struktur Data}
+Dataset berasal dari workbook \textit{electronic nose} untuk 12 potongan daging sapi yang telah dipisahkan menjadi 12 file CSV. Setiap file berisi 2.220 baris dan 16 kolom: Cut, Sample\_Index, Minute, TVC, Label, serta 11 kanal sensor. Kolom sensor dipertahankan sesuai nama aslinya. Berkas sumber tidak mengalami \textit{smoothing}, \textit{filtering}, interpolasi, normalisasi, atau penghapusan \textit{outlier} sebelum digunakan sebagai masukan analisis.
+
+\begin{table}[H]
+\centering
+\caption{Inventaris dataset D2}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Potongan daging} & \textbf{Sampel} & \textbf{Kanal sensor} & \textbf{Nilai kosong}\\
+\midrule
+Inside-Outside & 2.220 & 11 & 0\\
+Round & 2.220 & 11 & 0\\
+Top Sirloin & 2.220 & 11 & 0\\
+Tenderloin & 2.220 & 11 & 0\\
+Flap meat & 2.220 & 11 & 0\\
+Striploin & 2.220 & 11 & 0\\
+Rib eye & 2.220 & 11 & 0\\
+Skirt meat & 2.220 & 11 & 0\\
+Brisket & 2.220 & 11 & 0\\
+Clod Chuck & 2.220 & 11 & 0\\
+Shin & 2.220 & 11 & 0\\
+Fat & 2.220 & 11 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig1_inventory.png}
+\caption{Jumlah sampel pada setiap potongan daging. Seluruh potongan memiliki jumlah sampel yang sama.}
+\end{figure}
+
+\subsection{Karakteristik Sampling}
+Variabel Minute menunjukkan interval pengambilan sampel satu menit. Oleh karena itu, periode sampling adalah
+\[
+T_s=60~\text{s},
+\]
+dan frekuensi sampling
+\[
+f_s=\frac{1}{T_s}=\frac{1}{60}=0{,}016667~\text{Hz}
+=1~\text{sampel/menit}.
+\]
+Dengan $N=2.220$ sampel, resolusi frekuensi DFT adalah
+\[
+\Delta f=\frac{f_s}{N}=7{,}5075\times10^{-6}~\text{Hz}.
+\]
+Frekuensi Nyquist adalah
+\[
+f_N=\frac{f_s}{2}=0{,}008333~\text{Hz}
+=0{,}5~\text{siklus/menit}.
+\]
+
+\begin{table}[H]
+\centering
+\caption{Parameter sampling dataset}
+\begin{tabular}{ll}
+\toprule
+\textbf{Parameter} & \textbf{Nilai}\\
+\midrule
+Jumlah sampel per potongan & 2.220\\
+Interval sampling ($T_s$) & 60 detik = 1 menit\\
+Frekuensi sampling ($f_s$) & 0,016667 Hz = 1 sampel/menit\\
+Frekuensi Nyquist & 0,008333 Hz = 0,5 siklus/menit\\
+Resolusi frekuensi ($\Delta f$) & $7{,}5075\times10^{-6}$ Hz\\
+Jumlah kanal sensor & 11\\
+Jumlah pasangan potongan--sensor & 132\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pemeriksaan Data}
+Pemeriksaan dilakukan terhadap jumlah baris, keberadaan kolom waktu, label, dan kanal sensor, serta nilai kosong. Seluruh 12 file memenuhi struktur 2.220 baris dan 11 kanal sensor. Pemeriksaan ini memastikan konsistensi struktur, tetapi tidak membuktikan akurasi kalibrasi sensor atau kesetaraan satuan fisik antarkanal. Oleh karena itu, nilai sensor diperlakukan sebagai nilai pembacaan sesuai unit pada file.
+
+\subsection{Metode Filtering}
+Tiga metode \textit{smoothing} yang dibandingkan adalah \textit{moving average} 15 titik (MA15), \textit{moving average} 61 titik (MA61), dan Gaussian dengan $\sigma=10$ sampel serta radius kernel 40 sampel. \textit{Moving average} menggunakan koefisien FIR konstan
+\[
+h[k]=\frac{1}{M},
+\]
+untuk $M$ titik, sedangkan kernel Gaussian dinormalisasi agar jumlah koefisiennya sama dengan satu. Konvolusi terpusat menggunakan \textit{odd-symmetric extension} pada tepi untuk mengurangi penurunan buatan akibat \textit{zero-padding}.
+
+\begin{table}[H]
+\centering
+\caption{Metode filtering yang digunakan}
+\begin{tabular}{p{3cm}p{4.2cm}p{6cm}}
+\toprule
+\textbf{Metode} & \textbf{Definisi} & \textbf{Makna umum}\\
+\midrule
+MA15 & FIR \textit{boxcar} 15 tap; $h[k]=1/15$ & Penghalusan dengan jendela lebih pendek dan cenderung mempertahankan lebih banyak perubahan lokal.\\
+MA61 & FIR \textit{boxcar} 61 tap; $h[k]=1/61$ & Penghalusan lebih kuat karena jendela lebih panjang.\\
+Gaussian $\sigma=10$ & Kernel Gaussian diskrit, $\sigma=10$ sampel, radius 40 & Pembobotan terbesar berada di sekitar sampel pusat dan menurun secara Gaussian.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Untuk evaluasi komparatif tambahan, tabel \textit{filter comparison} juga memuat MA15 centered, MA61 centered, Gaussian $\sigma=10$, dan FIR15 delay-compensated. Hasil dari tabel tersebut dipisahkan dari tabel residual RMS karena definisi metriknya tidak identik.
+
+
+\subsubsection{Hubungan FIR dan Konvolusi}
+Untuk sistem linear time-invariant, keluaran filter dapat dinyatakan sebagai konvolusi antara sinyal masukan $x[n]$ dan respons impuls $h[n]$:
+\[
+y[n]=\sum_{k=0}^{M-1}h[k]x[n-k].
+\]
+Pada moving average dengan panjang $M$, seluruh koefisien bernilai sama, yaitu $h[k]=1/M$. Dengan demikian, MA15 menggunakan 15 koefisien sebesar $1/15$, sedangkan MA61 menggunakan 61 koefisien sebesar $1/61$. Kernel Gaussian menggunakan bobot terbesar di sekitar titik pusat dan semakin kecil terhadap jarak indeks, kemudian dinormalisasi agar jumlah koefisiennya sama dengan satu.
+
+Implementasi smoothing terpusat menggunakan \textit{odd-symmetric extension} pada kedua ujung data. Karena nilai sebelum dan sesudah titik tengah dipakai untuk menghitung keluaran, pendekatan ini merupakan pemrosesan offline dan bukan FIR kausal \textit{real-time}. MA15 memiliki setengah-lebar jendela 7 sampel (sekitar $\pm 7$ menit), sedangkan MA61 memiliki setengah-lebar 30 sampel (sekitar $\pm 30$ menit). Gaussian $\sigma=10$ menggunakan simpangan baku 10 sampel dan radius pemotongan 40 sampel. Pada implementasi kausal, sampel masa depan tidak tersedia sehingga rancangan filter dan delay harus diperlakukan secara terpisah.
+
+\subsubsection{Contoh Perhitungan Moving Average}
+Sebagai ilustrasi, lima belas pembacaan pertama kanal MQ135 pada potongan Brisket adalah 13,03; 16,48; 12,98; 12,87; 12,98; 15,69; 12,92; 13,03; 13,03; 12,98; 12,92; 13,03; 12,98; 12,98; dan 11,57. Rata-rata lokalnya adalah
+\[
+y[7]=\frac{13{,}03+16{,}48+12{,}98+12{,}87+12{,}98+15{,}69+12{,}92+13{,}03+13{,}03+12{,}98+12{,}92+13{,}03+12{,}98+12{,}98+11{,}57}{15}
+=13{,}298.
+\]
+Nilai 13,298 merupakan keluaran hasil pemrosesan 15 sampel, bukan pembacaan sensor baru.
+
+\subsubsection{Penanganan Tepi dan Trade-off}
+Konvolusi di dekat awal dan akhir deret memerlukan nilai di luar rentang pengamatan. Implementasi menggunakan \textit{odd-symmetric extension} untuk mengurangi artefak yang dapat muncul akibat \textit{zero-padding}. Ekstensi tersebut tetap merupakan asumsi matematis, bukan pengukuran tambahan, sehingga sampel di dekat batas deret perlu ditafsirkan secara hati-hati. Jendela lebih panjang cenderung menekan fluktuasi cepat lebih kuat, tetapi juga berpotensi mengaburkan transien dan perubahan mendadak yang mungkin relevan bagi respons sensor.
+
+\subsection{Evaluasi Filtering}
+Residual didefinisikan sebagai selisih sinyal mentah dan hasil filter:
+\[
+e[n]=x[n]-y[n].
+\]
+Residual RMS dihitung sebagai
+\[
+\mathrm{RMS}_{e}=
+\sqrt{\frac{1}{N}\sum_{n=0}^{N-1}e^2[n]}.
+\]
+\textit{Roughness} dihitung dari variasi antar-sampel berdasarkan tabel hasil \textit{filter comparison}. Penurunan \textit{roughness} menunjukkan berkurangnya fluktuasi lokal, tetapi tidak otomatis membuktikan bahwa seluruh komponen yang dihilangkan merupakan \textit{noise}.
+
+SNR proxy residual dihitung dengan
+\[
+\mathrm{SNR}_{proxy}
+=10\log_{10}
+\left(
+\frac{\sum_n y^2[n]}
+{\sum_n (x[n]-y[n])^2}
+\right).
+\]
+Nilai ini merupakan indikator berbasis residual untuk membandingkan tingkat \textit{smoothing}, bukan SNR fisik terukur, karena tidak tersedia sinyal referensi bersih.
+
+\subsection{Analisis DFT/FFT}
+Transformasi Fourier diskrit (DFT) untuk $N$ sampel didefinisikan sebagai
+\[
+X[k]=\sum_{n=0}^{N-1}x[n]\exp\left(-j\frac{2\pi kn}{N}\right),
+\qquad k=0,1,\ldots,N-1.
+\]
+Indeks $k$ menyatakan bin frekuensi. Dengan interval sampling $T_s$, frekuensi bin ke-$k$ adalah
+\[
+f[k]=\frac{k}{NT_s}=\frac{k f_s}{N}.
+\]
+FFT merupakan algoritma efisien untuk menghitung DFT, sedangkan rFFT memanfaatkan simetri spektrum sinyal real sehingga menghitung bagian frekuensi non-negatif.
+
+Pada analisis ini, sinyal dihilangkan tren linearnya (\textit{linear detrending}), dikalikan dengan Hann window periodik, lalu dihitung menggunakan rFFT. Window Hann mengurangi \textit{spectral leakage} akibat pemotongan sinyal pada batas jendela pengamatan, tetapi tidak menghilangkannya sepenuhnya. Spectral centroid dihitung sebagai rata-rata frekuensi berbobot amplitudo:
+\[
+C=\frac{\sum_{k\in\mathcal{K}} f[k]A[k]}{\sum_{k\in\mathcal{K}}A[k]},
+\]
+dengan $\mathcal{K}$ merupakan bin non-DC dan $A[k]$ amplitudo spektrum. Centroid bukan frekuensi puncak; frekuensi puncak adalah frekuensi pada bin dengan amplitudo terbesar.
+
+Untuk interval sampling satu menit, frekuensi sampling adalah 1 sampel/menit dan frekuensi Nyquist adalah 0,5 siklus/menit. Resolusi frekuensi sebesar $1/2220=0{,}00045045$ siklus/menit atau $7{,}5075\times10^{-6}$ Hz. Frekuensi di atas Nyquist tidak dapat diidentifikasi dari data tersebut. Hasil FFT harus dipahami sebagai ringkasan variasi temporal selama jendela pengamatan, terutama karena sinyal mengandung tren lambat dan transien.
+
+\textbf{Catatan reproduksibilitas pita spektrum.} Tabel hasil memuat fraksi daya Low, Mid, dan High, tetapi batas frekuensi numerik untuk ketiga pita belum tercantum dalam dokumentasi hasil yang diperiksa. Nilai ringkasan yang tersedia dipertahankan, tetapi batas pita harus dicatat dari skrip pembentuk metrik sebelum analisis per pita dinyatakan sepenuhnya dapat direproduksi. Batas baru tidak ditetapkan secara retrospektif tanpa menyelaraskannya dengan skrip sumber.
+
+
+Analisis frekuensi dilakukan dengan menghilangkan komponen DC, melakukan \textit{detrending} linear, menerapkan Hann window periodik, lalu menghitung \textit{one-sided real FFT}. Parameter yang ditinjau meliputi frekuensi puncak non-DC, amplitudo puncak, \textit{spectral centroid}, serta fraksi daya pada pita frekuensi rendah, menengah, dan tinggi. Frekuensi ditampilkan dalam siklus/menit maupun Hz sesuai tabel sumber.
+
+\section{Hasil dan Pembahasan}
+\subsection{Hasil Pemeriksaan Dataset}
+Hasil audit menunjukkan bahwa terdapat 12 jenis potongan daging, masing-masing memiliki 2.220 sampel dan 11 kanal sensor. Dengan demikian, analisis mencakup 132 pasangan potongan--sensor. Struktur data yang konsisten memungkinkan penerapan pipeline yang sama pada seluruh pasangan. Walaupun demikian, konsistensi jumlah baris tidak berarti bahwa semua kanal memiliki skala atau makna fisik yang sama.
+
+\subsection{Hasil Perbandingan Filtering}
+\begin{table}[H]
+\centering
+\caption{Ringkasan metrik filtering rata-rata pada 132 pasangan potongan--sensor}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Metode} & \textbf{Residual RMS} & \textbf{Residual STD} & \textbf{Filtered STD} & \textbf{Filtered range}\\
+\midrule
+Gaussian $\sigma=10$ & 0,32944 & 0,32951 & 2,85004 & 10,89399\\
+MA15 & 0,30021 & 0,30028 & 2,86343 & 11,25713\\
+MA61 & 0,37948 & 0,37955 & 2,83776 & 10,62773\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/fig2_residual.png}
+\caption{Rata-rata residual RMS pada 132 pasangan potongan--sensor.}
+\end{figure}
+
+Rata-rata residual RMS terendah diperoleh MA15 sebesar 0,30021, diikuti Gaussian $\sigma=10$ sebesar 0,32944, dan MA61 sebesar 0,37948. Residual RMS yang lebih kecil berarti hasil filter lebih dekat secara kuadrat terhadap sinyal mentah, bukan berarti filter tersebut paling efektif menghilangkan \textit{noise}.
+
+Pada metrik \textit{roughness}, MA61 centered menghasilkan penurunan rata-rata sekitar 94,03\%, Gaussian $\sigma=10$ sekitar 93,19\%, dan MA15 centered sekitar 87,47\%. Dengan demikian, MA61 cenderung paling kuat mereduksi variasi lokal, sedangkan MA15 lebih konservatif dalam mengubah bentuk sinyal.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/fig3_roughness.png}
+\caption{Rata-rata penurunan roughness berdasarkan tabel filter comparison.}
+\end{figure}
+
+Rata-rata perubahan RMS sinyal hasil filter relatif kecil, sekitar beberapa perseratus persen secara absolut pada tabel \textit{filter comparison}. Hal ini menunjukkan bahwa penghalusan terutama mengurangi variasi antar-sampel, sementara besaran keseluruhan sinyal tidak banyak berubah. Pemilihan filter tetap perlu mempertimbangkan apakah transien dan perubahan cepat merupakan informasi penting pada pengukuran.
+
+
+\subsection{Makna dan Batas Metrik Evaluasi}
+Residual RMS mengukur besar selisih antara sinyal mentah dan hasil filter. Nilai kecil menunjukkan keluaran filter lebih dekat terhadap sinyal mentah secara kuadrat, tetapi tidak otomatis berarti noise lebih sedikit. Sebaliknya, penurunan \textit{roughness} menunjukkan berkurangnya perubahan lokal antar-sampel, tetapi juga dapat terjadi karena detail transien ikut diratakan. Kedua metrik menjawab pertanyaan berbeda dan tidak boleh dipertukarkan.
+
+Rata-rata residual RMS pada 132 pasangan potongan--sensor adalah 0,30021 untuk MA15, 0,32944 untuk Gaussian $\sigma=10$, dan 0,37948 untuk MA61. Ringkasan penurunan \textit{roughness} adalah 87,47\% untuk MA15 centered, 93,19\% untuk Gaussian $\sigma=10$, dan 94,03\% untuk MA61 centered. Dengan demikian, MA61 paling kuat menekan variasi lokal menurut metrik \textit{roughness}, sedangkan MA15 menghasilkan selisih RMS terkecil terhadap sinyal mentah.
+
+Nilai SNR proxy tidak boleh disebut SNR sensor yang sesungguhnya. Rumus yang digunakan membandingkan energi keluaran filter dengan energi residual $(x-y)$, sementara sinyal referensi bersih tidak tersedia. Nilai tersebut hanya merupakan indikator internal untuk membandingkan konfigurasi smoothing menggunakan definisi yang sama.
+
+Definisi operasional matematis \textit{roughness} belum dicantumkan pada berkas hasil yang diperiksa. Tabel \texttt{filter\_comparison.csv} menyediakan kolom \texttt{Raw\_roughness}, \texttt{Filtered\_roughness}, \texttt{Roughness\_ratio}, dan \texttt{Roughness\_reduction\_pct}, tetapi rumus pembentuknya perlu ditambahkan ke skrip analisis dan dokumentasi. Laporan ini tidak mengasumsikan apakah roughness dihitung dari mean absolute first difference, RMS first difference, atau definisi lain.
+
+Pada spektrum, centroid rata-rata Raw sebesar 0,027008 siklus/menit, MA15 sebesar 0,002451, MA61 sebesar 0,001170, dan Gaussian $\sigma=10$ sebesar 0,001493 siklus/menit. Pola tersebut konsisten dengan karakter \textit{low-pass} dari smoothing, yaitu kontribusi relatif frekuensi lebih tinggi menjadi lebih kecil. Namun, pembahasan kuantitatif per pita Low/Mid/High masih memerlukan dokumentasi batas frekuensi numeriknya.
+
+\subsection{Contoh Visual Sinyal}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig5_example.png}
+\caption{Contoh sinyal Brisket--MQ135 sebelum dan setelah filtering.}
+\end{figure}
+
+Pada contoh Brisket--MQ135, kurva MA61 terlihat lebih halus dibandingkan MA15 karena menggunakan jendela yang lebih panjang. Gaussian $\sigma=10$ memberikan transisi yang lebih halus melalui pembobotan berpusat. Perbedaan tersebut menggambarkan \textit{trade-off} antara pengurangan fluktuasi dan pemeliharaan detail perubahan sinyal.
+
+\subsection{Hasil Analisis Frekuensi}
+\begin{table}[H]
+\centering
+\caption{Ringkasan spektral rata-rata}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Seri} & \textbf{Puncak (cpm)} & \textbf{Centroid (cpm)} & \textbf{Low} & \textbf{Mid} & \textbf{High}\\
+\midrule
+Raw & 0,000529 & 0,027008 & 93,65\% & 3,42\% & 2,93\%\\
+MA15 & 0,000529 & 0,002451 & 99,96\% & 0,03\% & 0,01\%\\
+MA61 & 0,000526 & 0,001170 & 100,00\% & 0,00\% & 0,00\%\\
+Gaussian $\sigma=10$ & 0,000526 & 0,001493 & 100,00\% & 0,00\% & 0,00\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/fig4_bands.png}
+\caption{Rata-rata fraksi daya spektral untuk sinyal mentah dan hasil filter.}
+\end{figure}
+
+Fraksi daya pada pita frekuensi tinggi pada sinyal Raw rata-rata sekitar 2,93\%. Setelah \textit{filtering}, fraksi tersebut turun menjadi sekitar 0,0123\% untuk MA15, 0,0010\% untuk MA61, dan mendekati 0\% untuk Gaussian $\sigma=10$. Pita frekuensi menengah dan tinggi juga mengalami penekanan yang kuat. Hasil ini konsisten dengan fungsi \textit{smoothing} sebagai \textit{low-pass filtering}.
+
+Frekuensi puncak rata-rata tidak boleh ditafsirkan sebagai identitas senyawa atau pola kimia spesifik. Sinyal sensor menunjukkan perubahan temporal pembacaan, sedangkan identifikasi senyawa memerlukan kalibrasi, karakterisasi sensor, dan metode analisis tambahan.
+
+\subsection{Interpretasi Label dan Transien}
+Label merupakan variabel kategori yang disimpan bersama data. Pada contoh eksperimental yang tersedia untuk satu kanal, transisi label teramati pada menit 301, 661, dan 901, masing-masing dari label 1 ke 2, 2 ke 3, dan 3 ke 4. Informasi ini berguna untuk menandai perubahan segmen pengamatan. Akan tetapi, makna fisik setiap label tidak dijelaskan secara lengkap pada metadata yang tersedia, sehingga laporan ini tidak memberikan interpretasi substantif terhadap kelas label.
+
+\section{Dashboard Interaktif}
+Dashboard dibangun menggunakan Streamlit dengan enam halaman utama: Overview, Signal Explorer, Filtering Analysis, FFT Analysis, Sensor \& Cut Comparison, serta Dataset \& Export. Pengguna dapat memilih potongan daging dan kanal sensor, mengamati sinyal terhadap waktu, membandingkan hasil filter, melihat spektrum, serta mengunduh dataset dan tabel hasil analisis.
+
+\begin{table}[H]
+\centering
+\caption{Fungsi halaman dashboard}
+\begin{tabular}{p{4.2cm}p{9.5cm}}
+\toprule
+\textbf{Halaman} & \textbf{Fungsi}\\
+\midrule
+Overview & Ringkasan jumlah dataset, jumlah kanal, cakupan sampel, dan preview sinyal.\\
+Signal Explorer & Eksplorasi sinyal mentah berdasarkan rentang waktu dan transisi label.\\
+Filtering Analysis & Perbandingan Raw, MA15, MA61, Gaussian $\sigma=10$, residual, dan metrik smoothing.\\
+FFT Analysis & Spektrum amplitudo satu sisi, frekuensi puncak, dan spectral centroid.\\
+Sensor \& Cut Comparison & Perbandingan statistik antar-sensor dan antar-potongan serta tabel metrik precomputed.\\
+Dataset \& Export & Preview data, distribusi label, dan unduhan CSV.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Paket dashboard menyertakan folder input berisi 12 CSV, folder results berisi tabel metrik, \texttt{app.py}, \texttt{requirements.txt}, \texttt{README.md}, dan skrip \texttt{run\_dashboard.bat}. Berkas \texttt{DASHBOARD\_SMOKE\_TEST.txt} mencatat pemeriksaan sintaks dan enam halaman utama sebagai PASS (Overview, Signal Explorer, Filtering Analysis, FFT Analysis, Sensor \& Cut Comparison, serta Dataset \& Export). Status tersebut merupakan smoke test dan pemeriksaan struktur, bukan bukti uji end-to-end interaksi browser pada seluruh kombinasi pilihan. Pengujian lokal tetap perlu dilakukan sebelum demonstrasi atau pengumpulan.
+
+\section{Keterbatasan Analisis}
+\begin{enumerate}[leftmargin=1.2cm]
+    \item Satuan fisik pembacaan kanal sensor tidak dirinci pada berkas data yang tersedia; nilai diperlakukan sebagai unit file.
+    \item Tidak tersedia sinyal referensi bersih, sehingga SNR yang dihitung merupakan \textit{smoothing proxy} dan bukan SNR fisik.
+    \item Perubahan lambat dan transien mendominasi sebagian sinyal; \textit{detrending} linear tidak menjamin sinyal menjadi stasioner.
+    \item Puncak FFT merupakan fitur temporal, bukan identifikasi senyawa kimia.
+    \item Makna rinci setiap kode Label dan prosedur akuisisi laboratorium tidak dijelaskan lengkap dalam metadata yang digunakan.
+    \item \textit{Smoothing} dapat mengurangi detail transien yang mungkin relevan; hasil perlu ditafsirkan sesuai tujuan pengukuran.
+\end{enumerate}
+
+\section{Kesimpulan}
+Dataset D2 terdiri atas 12 potongan daging sapi dengan masing-masing 2.220 sampel dan 11 kanal sensor, sehingga membentuk 132 pasangan potongan--sensor. Struktur tersebut konsisten untuk penerapan pipeline pengolahan sinyal yang seragam.
+
+Tiga metode \textit{smoothing} menunjukkan karakteristik berbeda. MA15 memberikan residual RMS rata-rata terendah, sedangkan MA61 menghasilkan pengurangan \textit{roughness} rata-rata tertinggi. Gaussian $\sigma=10$ berada di antara keduanya pada beberapa metrik. Karena residual RMS dan \textit{roughness} mengukur karakteristik yang berbeda, tidak ada satu metode yang dapat dinyatakan terbaik untuk semua tujuan tanpa mempertimbangkan detail sinyal yang harus dipertahankan.
+
+Analisis FFT memperlihatkan penekanan komponen frekuensi menengah dan tinggi setelah \textit{filtering}. Namun, interpretasi spektrum dibatasi pada karakteristik temporal sinyal dan tidak digunakan untuk menyimpulkan identitas senyawa kimia atau kualitas daging secara langsung.
+
+Dashboard interaktif menyediakan sarana eksplorasi hasil yang terintegrasi. Sebelum demonstrasi atau pengumpulan, aplikasi perlu dijalankan pada lingkungan lokal dengan dependensi yang sesuai dan diuji pada setiap halaman.
+
+\section{Saran}
+\begin{enumerate}[leftmargin=1.2cm]
+    \item Pastikan metadata satuan, kalibrasi, kondisi pengukuran, dan arti label tersedia sebelum membuat klaim fisik.
+    \item Bandingkan bentuk transien sebelum dan sesudah \textit{filtering} agar informasi penting tidak hilang.
+    \item Jika tujuan utama adalah identifikasi atau klasifikasi potongan daging, lanjutkan dengan ekstraksi fitur yang tervalidasi dan evaluasi model pada data terpisah.
+    \item Lakukan uji aplikasi pada komputer lokal, termasuk seluruh pilihan cut, sensor, unduhan, dan tampilan grafik.
+    \item Laporkan parameter filter, penanganan tepi, metode \textit{detrending}, window, dan satuan frekuensi secara konsisten.
+\end{enumerate}
+
+
+\appendix
+\section{Verifikasi Matematis dan Checklist}
+\subsection{Contoh DFT Empat Titik}
+Untuk urutan $x[n]=[1,0,-1,0]$, DFT maju dengan eksponen negatif dan tanpa normalisasi pada transformasi maju menghasilkan
+\[
+X[k]=[0,2,0,2].
+\]
+Energi domain waktu adalah
+\[
+\sum_n |x[n]|^2=1^2+0^2+(-1)^2+0^2=2.
+\]
+Energi domain frekuensi menurut Parseval adalah
+\[
+\frac{1}{N}\sum_k |X[k]|^2
+=\frac{1}{4}(0^2+2^2+0^2+2^2)=2.
+\]
+Kedua nilai sama untuk konvensi DFT yang digunakan.
+
+\subsection{Contoh Konvolusi}
+Untuk $x[n]=[1,2,3]$ dan respons impuls $h[n]=[0{,}5,0{,}5]$, konvolusi penuh menghasilkan
+\[
+y[n]=[0{,}5,\ 1{,}5,\ 2{,}5,\ 1{,}5].
+\]
+Jika FIR kausal hanya mengembalikan $N$ keluaran pertama dengan kondisi awal nol, hasilnya adalah $[0{,}5,\ 1{,}5,\ 2{,}5]$. Contoh ini membedakan mode konvolusi penuh dari filtering kausal sepanjang input.
+
+\subsection{Checklist Sebelum Pengumpulan}
+\begin{enumerate}[leftmargin=1.2cm]
+\item Pastikan identitas penulis, NRP, program studi, dosen, dan tahun pada sampul sudah benar.
+\item Pastikan seluruh 12 CSV yang digunakan sama dengan sumber dataset.
+\item Dokumentasikan rumus \textit{roughness} dan hitung ulang tabel ringkasannya.
+\item Tambahkan batas frekuensi numerik Low/Mid/High dan pastikan skrip serta tabel memakai batas yang sama.
+\item Jalankan dashboard secara lokal dan uji keenam halaman, pilihan 12 potongan, 11 sensor, grafik, dan tombol unduh.
+\item Jalankan ulang unit test Python. Jika implementasi Rust dinyatakan tervalidasi, kompilasi dan jalankan test Rust serta pembanding Python--Rust.
+\item Pastikan seluruh gambar memiliki caption, satuan sumbu, dan rujukan di dalam pembahasan.
+\end{enumerate}
+
+\section*{Daftar Referensi dan Sumber Data}
+\addcontentsline{toc}{section}{Daftar Referensi dan Sumber Data}
+Ahmad Radhy. (2026). \textit{Modul SPS: Teori, algoritma, dan praktikum}. Institut Teknologi Sepuluh Nopember, Fakultas Vokasi, Departemen Teknik Instrumentasi.
+
+Akhmad Ibnu Hija. (2026). \textit{Sistem Pengolahan Sinyal: Basic operation and convolution} [Materi perkuliahan].
+
+Oppenheim, A. V., \& Schafer, R. W. (2010). \textit{Discrete-time signal processing} (3rd ed.). Pearson.
+
+Smith, S. W. (1997). \textit{The scientist and engineer's guide to digital signal processing}. California Technical Publishing.
+
+Lyons, R. G. (2011). \textit{Understanding digital signal processing} (3rd ed.). Pearson.
+
+Dataset \textit{electronic nose} dari berbagai potongan daging sapi, workbook sumber yang disertakan dalam paket Datasets.zip dan dipisahkan menjadi 12 file CSV untuk analisis.
+
+Tabel hasil pemrosesan D2: \texttt{All\_12\_BeefCuts\_11Sensors\_Filtering\_Metrics.csv}; \texttt{FFT\_All\_12\_Cuts\_11\_Sensors\_Raw\_vs\_Filters.csv}; \texttt{Filter\_Comparison\_All\_132\_Channels.csv}; \texttt{DFT\_FFT\_All\_528\_Spectra.csv}.
+
+\end{document}

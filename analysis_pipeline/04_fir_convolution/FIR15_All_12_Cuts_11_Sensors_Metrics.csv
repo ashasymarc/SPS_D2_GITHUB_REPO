@@ -1,0 +1,133 @@
+Cut,Sensor,N,FIR_length,FIR_coefficients,Causality,Group_delay_samples,Group_delay_minutes,Streaming_chunk_size,Max_abs_error_lfilter_vs_stream,Max_abs_error_lfilter_vs_full_convolution_prefix,Interior_RMSE_vs_centered_MA15,Interior_max_abs_difference_vs_centered_MA15,Initial_transient_samples
+Brisket,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Brisket,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Clod Chuck,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Fat,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Flap meat,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Inside-Outside,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Rib eye,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Round,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Shin,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Skirt meat,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Striploin,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Tenderloin,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ135,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ136,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ137,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ138,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ2,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ3,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ4,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ5,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ6,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ8,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14
+Top Sirloin,MQ9,2220,15,1/15 repeated 15 times,"Causal FIR, zero initial state",7,7,137,0.0,0.0,0.0,0.0,14

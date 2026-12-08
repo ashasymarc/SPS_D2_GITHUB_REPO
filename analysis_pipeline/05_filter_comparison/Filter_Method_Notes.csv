@@ -1,0 +1,5 @@
+Method,Parameters,Implementation,Group_delay,Caveat
+MA15_centered,15,Centered offline,7 samples (alignment center),7 minutes equivalent; uses future samples
+MA61_centered,61,Centered offline,30 samples,30 minutes equivalent; uses future samples
+Gaussian_sigma10,sigma=10; truncate=4,"Centered offline, reflect boundary",Nominally zero-phase offline,Uses future samples; effective support radius 40 samples
+FIR15_delay_compensated,15,Causal FIR then shifted for offline comparison,7 samples causal group delay,Reported after delay compensation; first/last 40 excluded for common comparison
