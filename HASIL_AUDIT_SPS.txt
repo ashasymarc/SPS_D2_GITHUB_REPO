@@ -1,0 +1,737 @@
+﻿========================================
+AUDIT PROJECT SPS
+========================================
+
+===== A. FILE ANALYSIS PIPELINE =====
+
+FullName                                
+--------                                
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+
+===== B. FILE DASHBOARD =====
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+C:\Users\LENOVO\Downloads\SPS CRAFFTY...
+
+===== C. KODE DASHBOARD APP.PY =====
+from pathlib import Path
+import io
+import zipfile
+import numpy as np
+import pandas as pd
+import plotly.express as px
+import plotly.graph_objects as go
+import streamlit as st
+
+# ---------------------------- Configuration ----------------------------
+st.set_page_config(
+    page_title="SPS Analysis Dashboard",
+    page_icon="ã€°ï¸",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+ROOT = Path(__file__).parent
+INPUT = ROOT / "input"
+RESULTS = ROOT / "results"
+SENSORS = ["MQ135", "MQ136", "MQ137", "MQ138", "MQ2", "MQ3", "MQ4", "MQ5", "MQ6", "MQ8", "MQ9"]
+CUT_FILES = {
+    "Inside-Outside": "inside_outside.csv",
+    "Round": "round.csv",
+    "Top Sirloin": "top_sirloin.csv",
+    "Tenderloin": "tenderloin.csv",
+    "Flap meat": "flap_meat.csv",
+    "Striploin": "striploin.csv",
+    "Rib eye": "rib_eye.csv",
+    "Skirt meat": "skirt_meat.csv",
+    "Brisket": "brisket.csv",
+    "Clod Chuck": "clod_chuck.csv",
+    "Shin": "shin.csv",
+    "Fat": "fat.csv",
+}
+METHODS = ["Raw", "MA15", "MA61", "Gaussian Ïƒ10"]
+
+# ---------------------------- Data loading -----------------------------
+@st.cache_data(show_spinner=False)
+def load_cut(cut):
+    path = INPUT / CUT_FILES[cut]
+    if not path.exists():
+        raise FileNotFoundError(f"File tidak ditemukan: {path}")
+    df = pd.read_csv(path)
+    required = {"Minute", "Label", *SENSORS}
+    missing = required.difference(df.columns)
+    if missing:
+        raise ValueError(f"Kolom wajib tidak ditemukan pada {path.name}: {sorted(missing)}")
+    return df
+
+@st.cache_data(show_spinner=False)
+def load_metrics(filename):
+    path = RESULTS / filename
+    return pd.read_csv(path) if path.exists() else pd.DataFrame()
+
+def odd_reflect_convolve(x, kernel):
+    """Centered convolution with odd-symmetric edge extension."""
+    x = np.asarray(x, dtype=float)
+    radius = len(kernel) // 2
+    if radius == 0:
+        return x.copy()
+    if len(x) <= radius:
+        return np.convolve(x, kernel, mode="same")
+    left = 2*x[0] - x[1:radius+1][::-1]
+    right = 2*x[-1] - x[-radius-1:-1][::-1]
+    padded = np.concatenate([left, x, right])
+    return np.convolve(padded, kernel, mode="valid")
+
+def filter_signal(x, method):
+    x = np.asarray(x, dtype=float)
+    if method == "Raw":
+        return x.copy()
+    if method == "MA15":
+        return odd_reflect_convolve(x, np.ones(15) / 15)
+    if method == "MA61":
+        return odd_reflect_convolve(x, np.ones(61) / 61)
+    if method == "Gaussian Ïƒ10":
+        radius, sigma = 40, 10.0
+        k = np.arange(-radius, radius + 1)
+        kernel = np.exp(-0.5 * (k / sigma) ** 2)
+        kernel /= kernel.sum()
+        return odd_reflect_convolve(x, kernel)
+    return x.copy()
+
+def fft_spectrum(x, dt_min=1.0):
+    """Linear detrend + periodic Hann + one-sided real FFT."""
+    x = np.asarray(x, dtype=float)
+    n = len(x)
+    t = np.arange(n, dtype=float)
+    slope, intercept = np.polyfit(t, x, 1)
+    detrended = x - (slope*t + intercept)
+    window = 0.5 - 0.5*np.cos(2*np.pi*np.arange(n)/n)
+    spectrum = np.fft.rfft(detrended * window)
+    freq = np.fft.rfftfreq(n, d=dt_min)  # cycles/minute
+    amp = np.abs(spectrum) / window.sum()
+    if len(amp) > 2:
+        amp[1:-1] *= 2
+    return freq, amp
+
+def residual_snr_proxy(raw, filtered):
+    residual = np.asarray(raw) - np.asarray(filtered)
+    numerator = np.sum(np.asarray(filtered)**2)
+    denominator = np.sum(residual**2)
+    if denominator <= 0:
+        return np.nan
+    return 10*np.log10(numerator/denominator)
+
+def metric_cards(items):
+    cols = st.columns(len(items))
+    for col, (label, value, help_text) in zip(cols, items):
+        col.metric(label, value, help=help_text)
+
+# ------------------------------- Styling --------------------------------
+st.markdown("""
+<style>
+.block-container {padding-top: 1.6rem; padding-bottom: 2.5rem;}
+[data-testid="stMetric"] {background: #f4f7fb; border: 1px solid #e4eaf2;
+    padding: 14px 16px; border-radius: 12px;}
+section[data-testid="stSidebar"] {background: #f5f7fb;}
+h1, h2, h3 {letter-spacing: -0.02em;}
+.small-note {color: #64748b; font-size: 0.88rem;}
+</style>
+""", unsafe_allow_html=True)
+
+# -------------------------------- Sidebar -------------------------------
+st.sidebar.title("SPS ANALYSIS")
+st.sidebar.caption("Electronic Nose â€¢ Beef Cuts â€¢ Signal Processing")
+page = st.sidebar.radio(
+    "NAVIGATION",
+    ["Overview", "Signal Explorer", "Filtering Analysis", "FFT Analysis",
+     "Sensor & Cut Comparison", "Dataset & Export"],
+)
+st.sidebar.divider()
+selected_cut = st.sidebar.selectbox("Beef cut", list(CUT_FILES.keys()), index=8)
+selected_sensor = st.sidebar.selectbox("Sensor channel", SENSORS, index=0)
+st.sidebar.caption("Sampling: 1 sample/minute â€¢ Î”t = 60 seconds")
+
+try:
+    df = load_cut(selected_cut)
+except Exception as exc:
+    st.error(f"Gagal memuat dataset: {exc}")
+    st.info("Pastikan seluruh 12 CSV berada di folder input/.")
+    st.stop()
+
+raw = df[selected_sensor].astype(float).to_numpy()
+minute = df["Minute"].to_numpy()
+label = df["Label"].to_numpy()
+filt = {m: filter_signal(raw, m) for m in METHODS}
+
+# ------------------------------- Overview -------------------------------
+if page == "Overview":
+    st.title("SPS Analysis Dashboard")
+    st.markdown("**Signal processing and exploratory analysis of electronic-nose measurements across 12 beef cuts.**")
+    st.caption("Dashboard interaktif untuk meninjau sinyal mentah, filtering FIR, Gaussian smoothing, dan karakteristik frekuensi.")
+    all_data = []
+    for cut, filename in CUT_FILES.items():
+        d = load_cut(cut)
+        all_data.append({"Cut": cut, "Samples": len(d), "Sensors": len(SENSORS),
+                         "Start (min)": d["Minute"].min(), "End (min)": d["Minute"].max()})
+    inventory = pd.DataFrame(all_data)
+    metric_cards([
+        ("Beef cuts", "12", "Jumlah jenis potongan daging dalam dataset"),
+        ("Sensor channels", "11", "MQ135, MQ136, MQ137, MQ138, MQ2, MQ3, MQ4, MQ5, MQ6, MQ8, MQ9"),
+        ("Cut-sensor pairs", "132", "12 cuts Ã— 11 sensor channels"),
+        ("Samples / cut", f"{len(df):,}", "Jumlah sampel pada dataset yang dipilih"),
+    ])
+    st.subheader("Dataset coverage")
+    c1, c2 = st.columns([1.25, 1])
+    with c1:
+        fig = px.bar(inventory, x="Cut", y="Samples", color="Samples",
+                     color_continuous_scale="Blues", title="Jumlah sampel per beef cut")
+        fig.update_layout(showlegend=False, xaxis_title="", yaxis_title="Samples")
+        st.plotly_chart(fig, use_container_width=True)
+    with c2:
+        st.markdown("**Dataset overview**")
+        st.dataframe(inventory, use_container_width=True, hide_index=True)
+    st.subheader(f"Current signal preview â€¢ {selected_cut} / {selected_sensor}")
+    preview = pd.DataFrame({"Minute": minute, "Raw": raw, "MA15": filt["MA15"],
+                             "MA61": filt["MA61"], "Gaussian Ïƒ10": filt["Gaussian Ïƒ10"]})
+    fig = go.Figure()
+    for name in ["Raw", "MA15", "MA61", "Gaussian Ïƒ10"]:
+        fig.add_trace(go.Scatter(x=preview["Minute"], y=preview[name], name=name, mode="lines"))
+    fig.update_layout(height=430, xaxis_title="Time (minute)", yaxis_title="Sensor reading (file units)",
+                      hovermode="x unified", legend_title="Signal")
+    st.plotly_chart(fig, use_container_width=True)
+    st.info("Interpretation note: changes in the sensor signal may include slow trends and transients. They should not automatically be classified as noise.")
+
+# ---------------------------- Signal Explorer ---------------------------
+elif page == "Signal Explorer":
+    st.title("Signal Explorer")
+    st.caption("Eksplorasi sinyal pada domain waktu dengan pilihan kanal, rentang waktu, dan label.")
+    max_min = int(np.nanmax(minute))
+    time_range = st.slider("Rentang waktu (menit)", 1, max_min, (1, min(max_min, 600)))
+    show_label = st.checkbox("Tampilkan batas transisi label", value=True)
+    mask = (minute >= time_range[0]) & (minute <= time_range[1])
+    signal_view = pd.DataFrame({"Minute": minute[mask], "Raw": raw[mask],
+                                "Label": label[mask]})
+    fig = go.Figure()
+    fig.add_trace(go.Scatter(x=signal_view["Minute"], y=signal_view["Raw"],
+                             name="Raw signal", mode="lines", line=dict(width=1.25)))
+    if show_label:
+        transitions = np.where(np.diff(label) != 0)[0]
+        for idx in transitions:
+            xline = minute[idx+1]
+            if time_range[0] <= xline <= time_range[1]:
+                fig.add_vline(x=xline, line_dash="dash", line_color="#d97706",
+                              annotation_text=f"Label {label[idx]}â†’{label[idx+1]}",
+                              annotation_position="top")
+    fig.update_layout(height=480, xaxis_title="Time (minute)",
+                      yaxis_title="Sensor reading (file units)", hovermode="x")
+    st.plotly_chart(fig, use_container_width=True)
+    st.subheader("Signal statistics")
+    metric_cards([
+        ("Mean", f"{np.mean(raw):.4f}", "Rata-rata seluruh sampel pada kanal terpilih"),
+        ("Standard deviation", f"{np.std(raw, ddof=1):.4f}", "Simpangan baku sampel"),
+        ("Minimum", f"{np.min(raw):.4f}", "Nilai minimum"),
+        ("Maximum", f"{np.max(raw):.4f}", "Nilai maksimum"),
+    ])
+    st.dataframe(signal_view, use_container_width=True, hide_index=True)
+
+# --------------------------- Filtering Analysis -------------------------
+elif page == "Filtering Analysis":
+    st.title("Filtering Analysis")
+    st.caption("Perbandingan sinyal mentah dengan MA15, MA61, dan Gaussian Ïƒ10.")
+    method = st.selectbox("Pilih metode filter", METHODS[1:], index=0)
+    filtered = filt[method]
+    residual = raw - filtered
+    fig = go.Figure()
+    fig.add_trace(go.Scatter(x=minute, y=raw, name="Raw", opacity=.55, line=dict(width=1)))
+    fig.add_trace(go.Scatter(x=minute, y=filtered, name=method, line=dict(width=2)))
+    fig.update_layout(height=470, xaxis_title="Time (minute)",
+                      yaxis_title="Sensor reading (file units)", hovermode="x unified")
+    st.plotly_chart(fig, use_container_width=True)
+    snr = residual_snr_proxy(raw, filtered)
+    metric_cards([
+        ("Residual RMS", f"{np.sqrt(np.mean(residual**2)):.5f}", "RMS dari selisih raw dan filtered"),
+        ("Residual STD", f"{np.std(residual, ddof=1):.5f}", "Simpangan baku residual"),
+        ("Filtered STD", f"{np.std(filtered, ddof=1):.5f}", "Simpangan baku sinyal hasil filter"),
+        ("SNR proxy", f"{snr:.2f} dB", "Proxy berbasis residual, bukan SNR fisik terukur"),
+    ])
+    fig2 = go.Figure()
+    fig2.add_trace(go.Scatter(x=minute, y=residual, name="Residual", line=dict(color="#b45309", width=1)))
+    fig2.add_hline(y=0, line_dash="dot", line_color="gray")
+    fig2.update_layout(height=300, title="Residual signal (Raw âˆ’ Filtered)",
+                       xaxis_title="Time (minute)", yaxis_title="Residual")
+    st.plotly_chart(fig2, use_container_width=True)
+    st.warning("SNR pada dashboard adalah smoothing proxy: 10 log10(Î£ filteredÂ² / Î£(raw âˆ’ filtered)Â²). Karena tidak tersedia clean reference signal, nilai ini bukan SNR fisik yang terukur.")
+    st.subheader("All-method comparison")
+    compare = pd.DataFrame({
+        "Method": METHODS,
+        "Residual RMS": [np.sqrt(np.mean((raw-filt[m])**2)) for m in METHODS],
+        "Residual STD": [np.std(raw-filt[m], ddof=1) for m in METHODS],
+        "SNR proxy (dB)": [residual_snr_proxy(raw, filt[m]) if m != "Raw" else np.nan for m in METHODS],
+        "Filtered STD": [np.std(filt[m], ddof=1) for m in METHODS],
+    })
+    st.dataframe(compare.round(5), use_container_width=True, hide_index=True)
+    st.download_button("Download filtering comparison (CSV)", compare.to_csv(index=False).encode(),
+                       file_name=f"{selected_cut}_{selected_sensor}_filtering.csv", mime="text/csv")
+
+# ------------------------------ FFT Analysis ----------------------------
+elif page == "FFT Analysis":
+    st.title("FFT Analysis")
+    st.caption("Analisis spektrum satu sisi dari sinyal yang telah di-detrend secara linear dan diberi periodic Hann window.")
+    method = st.selectbox("Signal series", METHODS, index=0)
+    signal = filt[method]
+    freq, amp = fft_spectrum(signal, dt_min=1.0)
+    positive = freq > 0
+    spec = pd.DataFrame({"Frequency (cycles/min)": freq[positive],
+                         "Amplitude": amp[positive]})
+    fig = px.line(spec, x="Frequency (cycles/min)", y="Amplitude",
+                  title=f"One-sided amplitude spectrum â€¢ {selected_cut} / {selected_sensor} / {method}")
+    fig.update_layout(height=480)
+    st.plotly_chart(fig, use_container_width=True)
+    if len(spec):
+        peak_idx = spec["Amplitude"].idxmax()
+        peak_freq = float(spec.loc[peak_idx, "Frequency (cycles/min)"])
+        peak_amp = float(spec.loc[peak_idx, "Amplitude"])
+        centroid = float((spec["Frequency (cycles/min)"]*spec["Amplitude"]).sum() /
+                         max(spec["Amplitude"].sum(), 1e-15))
+    else:
+        peak_freq, peak_amp, centroid = np.nan, np.nan, np.nan
+    metric_cards([
+        ("Peak frequency", f"{peak_freq:.6f} cyc/min", "Frekuensi pada puncak spektrum non-DC"),
+        ("Peak amplitude", f"{peak_amp:.5f}", "Amplitudo spektrum satu sisi"),
+        ("Spectral centroid", f"{centroid:.6f} cyc/min", "Rata-rata frekuensi berbobot amplitudo"),
+        ("Nyquist", "0.5 cyc/min", "Sampling interval 1 menit"),
+    ])
+    st.info("Frekuensi spektral menggambarkan variasi temporal sensor. Puncak FFT tidak dengan sendirinya mengidentifikasi senyawa kimia.")
+    st.download_button("Download FFT spectrum (CSV)", spec.to_csv(index=False).encode(),
+                       file_name=f"{selected_cut}_{selected_sensor}_{method.replace(' ','_')}_fft.csv",
+                       mime="text/csv")
+
+# ----------------------- Sensor & Cut Comparison ------------------------
+elif page == "Sensor & Cut Comparison":
+    st.title("Sensor & Cut Comparison")
+    tab1, tab2, tab3 = st.tabs(["Sensor comparison", "Beef-cut comparison", "Precomputed metrics"])
+    filt_metrics = load_metrics("filtering_metrics.csv")
+    fft_metrics = load_metrics("fft_metrics.csv")
+    with tab1:
+        st.markdown("Bandingkan nilai rata-rata dan variasi antar-kanal sensor untuk satu jenis potongan daging.")
+        means = pd.DataFrame({"Sensor": SENSORS,
+                              "Mean": [load_cut(selected_cut)[s].mean() for s in SENSORS],
+                              "STD": [load_cut(selected_cut)[s].std() for s in SENSORS]})
+        fig = px.bar(means, x="Sensor", y="Mean", color="STD",
+                     color_continuous_scale="Teal", title=f"Mean sensor reading â€¢ {selected_cut}")
+        st.plotly_chart(fig, use_container_width=True)
+        st.dataframe(means.round(4), use_container_width=True, hide_index=True)
+    with tab2:
+        st.markdown("Bandingkan satu sensor pada seluruh 12 beef cuts.")
+        rows = []
+        for cut in CUT_FILES:
+            d = load_cut(cut)
+            rows.append({"Cut": cut, "Mean": d[selected_sensor].mean(),
+                         "STD": d[selected_sensor].std(), "Min": d[selected_sensor].min(),
+                         "Max": d[selected_sensor].max()})
+        comp = pd.DataFrame(rows)
+        fig = px.bar(comp, x="Cut", y="Mean", color="STD", color_continuous_scale="Blues",
+                     title=f"{selected_sensor}: mean reading across beef cuts")
+        fig.update_layout(xaxis_title="", yaxis_title="Mean sensor reading (file units)")
+        st.plotly_chart(fig, use_container_width=True)
+        st.dataframe(comp.round(4), use_container_width=True, hide_index=True)
+    with tab3:
+        if not filt_metrics.empty:
+            st.markdown("**Filtering metrics**")
+            cut_filter = st.selectbox("Cut for filtering metrics", sorted(filt_metrics["Cut"].unique()))
+            fm = filt_metrics[filt_metrics["Cut"].str.lower() == cut_filter.lower()]
+            st.dataframe(fm, use_container_width=True, hide_index=True)
+        if not fft_metrics.empty:
+            st.markdown("**FFT metrics**")
+            cut_fft = st.selectbox("Cut for FFT metrics", sorted(fft_metrics["Cut"].unique()))
+            sensor_fft = st.selectbox("Sensor for FFT metrics", SENSORS, key="fft_metric_sensor")
+            method_fft = st.selectbox("Series for FFT metrics", METHODS, key="fft_metric_method")
+            sub = fft_metrics[
+                (fft_metrics["Cut"].str.lower() == cut_fft.lower()) &
+                (fft_metrics["Sensor"] == sensor_fft) &
+                (fft_metrics["Series"] == method_fft)
+            ]
+            st.dataframe(sub, use_container_width=True, hide_index=True)
+        st.caption("Tabel ini menampilkan metrik hasil analisis yang sudah tersedia dalam project, bukan hasil estimasi baru.")
+
+# ---------------------------- Dataset & Export ---------------------------
+elif page == "Dataset & Export":
+    st.title("Dataset & Export")
+    st.caption("Pemeriksaan struktur data, label, dan unduhan hasil.")
+    metric_cards([
+        ("Rows", f"{len(df):,}", "Jumlah baris pada cut terpilih"),
+        ("Columns", str(len(df.columns)), "Jumlah kolom pada file CSV"),
+        ("Label classes", str(df["Label"].nunique()), "Jumlah kelas label"),
+        ("Missing values", str(int(df.isna().sum().sum())), "Total nilai kosong pada file"),
+    ])
+    st.subheader("Dataset preview")
+    st.dataframe(df.head(100), use_container_width=True, hide_index=True)
+    st.subheader("Label distribution")
+    label_counts = df["Label"].value_counts().sort_index().rename_axis("Label").reset_index(name="Samples")
+    fig = px.bar(label_counts, x="Label", y="Samples", color="Label", title="Sample count per label")
+    st.plotly_chart(fig, use_container_width=True)
+    st.download_button("Download selected raw dataset (CSV)", df.to_csv(index=False).encode(),
+                       file_name=CUT_FILES[selected_cut], mime="text/csv")
+    st.subheader("Download project result tables")
+    for filename, label_text in [
+        ("filtering_metrics.csv", "Filtering metrics"),
+        ("fft_metrics.csv", "FFT metrics"),
+        ("filter_comparison.csv", "Filter comparison"),
+        ("dft_fft_metrics.csv", "DFT / FFT metrics"),
+    ]:
+        path = RESULTS / filename
+        if path.exists():
+            st.download_button(f"Download {label_text}", path.read_bytes(),
+                               file_name=filename, mime="text/csv", key=f"dl_{filename}")
+
+st.sidebar.divider()
+st.sidebar.caption("SPS â€¢ Data-driven signal analysis")
+st.sidebar.caption("12 cuts Â· 11 channels Â· 132 channel records")
+
+===== D1. STRUKTUR ANALYSIS PIPELINE =====
+Folder PATH listing
+Volume serial number is E2E8-DCFD
+C:\USERS\LENOVO\DOWNLOADS\SPS CRAFFTY\SPS_D2_GITHUB_REPO\ANALYSIS_PIPELINE
++---01_audit
+|       audit_dataset.py
+|       audit_report.md
+|       audit_summary.json
+|       file_inventory.csv
+|       hdf5_structure.csv
+|       workbook_sheets.csv
+|       
++---02_preprocessing
+|   |   TAHAP2_BEEF_PREPROCESSING.md
+|   |   
+|   +---processed
+|   |   \---beef
+|   |           beef_cuts_clean.csv
+|   |           brisket.csv
+|   |           clod_chuck.csv
+|   |           fat.csv
+|   |           flap_meat.csv
+|   |           inside_outside.csv
+|   |           metadata.json
+|   |           preprocess_beef.py
+|   |           rib_eye.csv
+|   |           round.csv
+|   |           shin.csv
+|   |           skirt_meat.csv
+|   |           striploin.csv
+|   |           tenderloin.csv
+|   |           top_sirloin.csv
+|   |           
+|   \---raw
+|           e-nose_dataset_12_beef_cuts.xlsx
+|           
++---03_fft
+|   |   FFT_All_12_Cuts_11_Sensors_Raw_vs_Filters.csv
+|   |   FFT_All_12_Cuts_11_Sensors_Raw_vs_Filters.xlsx
+|   |   FFT_HighBand_Power_Comparison.png
+|   |   FFT_Raw_Spectral_Centroid_By_Sensor.png
+|   |   FFT_Raw_Summary_By_Sensor.csv
+|   |   README_TAHAP3_FFT.txt
+|   |   
+|   \---plots
+|           brisket_fft_raw_vs_filters.png
+|           clod_chuck_fft_raw_vs_filters.png
+|           fat_fft_raw_vs_filters.png
+|           flap_meat_fft_raw_vs_filters.png
+|           inside_outside_fft_raw_vs_filters.png
+|           rib_eye_fft_raw_vs_filters.png
+|           round_fft_raw_vs_filters.png
+|           shin_fft_raw_vs_filters.png
+|           skirt_meat_fft_raw_vs_filters.png
+|           striploin_fft_raw_vs_filters.png
+|           tenderloin_fft_raw_vs_filters.png
+|           top_sirloin_fft_raw_vs_filters.png
+|           
++---04_fir_convolution
+|   |   brisket_FIR15_causal.csv
+|   |   Brisket_MQ135_FIR15_Example.png
+|   |   clod_chuck_FIR15_causal.csv
+|   |   fat_FIR15_causal.csv
+|   |   FIR15_All_12_Cuts_11_Sensors_Metrics.csv
+|   |   FIR15_Convolution_Results.xlsx
+|   |   flap_meat_FIR15_causal.csv
+|   |   inside_outside_FIR15_causal.csv
+|   |   README_TAHAP4_FIR.txt
+|   |   rib_eye_FIR15_causal.csv
+|   |   round_FIR15_causal.csv
+|   |   shin_FIR15_causal.csv
+|   |   skirt_meat_FIR15_causal.csv
+|   |   striploin_FIR15_causal.csv
+|   |   TAHAP4_VALIDATION_SUMMARY.json
+|   |   tenderloin_FIR15_causal.csv
+|   |   top_sirloin_FIR15_causal.csv
+|   |   
+|   \---plots
+|           brisket_fir15.png
+|           clod_chuck_fir15.png
+|           fat_fir15.png
+|           flap_meat_fir15.png
+|           inside_outside_fir15.png
+|           rib_eye_fir15.png
+|           round_fir15.png
+|           shin_fir15.png
+|           skirt_meat_fir15.png
+|           striploin_fir15.png
+|           tenderloin_fir15.png
+|           top_sirloin_fir15.png
+|           
++---05_filter_comparison
+|   |   Filter_Comparison_All_132_Channels.csv
+|   |   Filter_Comparison_Summary.csv
+|   |   Filter_Method_Notes.csv
+|   |   README_TAHAP5.txt
+|   |   summary.json
+|   |   Tahap5_Filter_Comparison.xlsx
+|   |   
+|   \---plots
+|           Brisket_MQ135_Filter_Comparison.png
+|           Brisket_MQ135_Spectrum_Filtered.png
+|           Theoretical_Filter_Frequency_Response.png
+|           
++---06_dft_fft
+|   |   DFT_FFT_All_528_Spectra.csv
+|   |   DFT_FFT_Method_Summary.csv
+|   |   DFT_FFT_Validation.json
+|   |   DFT_Raw_Summary_By_Sensor.csv
+|   |   High_Band_Change_vs_Raw.csv
+|   |   Parseval_All_132_Channels.csv
+|   |   README_TAHAP6.txt
+|   |   Tahap6_DFT_FFT_Analysis.xlsx
+|   |   
+|   \---plots
+|           Brisket_MQ135_Amplitude_Spectrum.png
+|           Brisket_MQ135_PSD.png
+|           Brisket_MQ135_Time_Domain.png
+|           Parseval_Relative_Error.png
+|           
+\---07_python_rust
+    |   README_TAHAP7.md
+    |   
+    +---code
+    |       sps.rs
+    |       sps_core.py
+    |       verify_rust_output.py
+    |       
+    +---results
+    |       python_test_log.txt
+    |       
+    \---tests
+            test_sps.py
+            
+
+===== D2. STRUKTUR DASHBOARD =====
+Folder PATH listing
+Volume serial number is E2E8-DCFD
+C:\USERS\LENOVO\DOWNLOADS\SPS CRAFFTY\SPS_D2_GITHUB_REPO\DASHBOARD
+|   app.py
+|   DASHBOARD_SMOKE_TEST.txt
+|   Laporan_Analisis_SPS_D2_Beef_Cuts.docx
+|   README.md
+|   requirements.txt
+|   run_dashboard.bat
+|   
++---input
+|       brisket.csv
+|       clod_chuck.csv
+|       fat.csv
+|       flap_meat.csv
+|       inside_outside.csv
+|       metadata.json
+|       README.txt
+|       rib_eye.csv
+|       round.csv
+|       shin.csv
+|       skirt_meat.csv
+|       striploin.csv
+|       tenderloin.csv
+|       top_sirloin.csv
+|       
+\---results
+        dft_fft_metrics.csv
+        fft_metrics.csv
+        filtering_metrics.csv
+        filter_comparison.csv
+        report_fft_summary.csv
+        report_filter_summary.csv
+        report_roughness_summary.csv
+        
+
+===== E. REQUIREMENTS =====
+streamlit>=1.35
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+
+===== F. README =====
+# SPS Analysis Dashboard
+
+Dashboard interaktif untuk project Sistem Pengolahan Sinyal (SPS), studi kasus electronic nose pada 12 beef cuts.
+
+## Isi
+- `app.py`: aplikasi Streamlit.
+- `input/`: 12 CSV data mentah, README, dan metadata.
+- `results/`: tabel metrik filtering, FFT, perbandingan filter, dan DFT/FFT.
+
+## Menjalankan di Windows
+1. Ekstrak folder project.
+2. Buka Command Prompt / PowerShell pada folder `SPS_ANALYSIS_DASHBOARD`.
+3. Buat virtual environment (opsional tetapi disarankan):
+   `python -m venv .venv`
+4. Aktifkan:
+   `.venv\\Scripts\\activate`
+5. Install:
+   `pip install -r requirements.txt`
+6. Jalankan:
+   `streamlit run app.py`
+
+Browser akan membuka dashboard secara lokal.
+
+## Menu
+1. Overview
+2. Signal Explorer
+3. Filtering Analysis
+4. FFT Analysis
+5. Sensor & Cut Comparison
+6. Dataset & Export
+
+## Catatan metodologis
+- Setiap beef cut berisi 2.220 sampel dan 11 kanal sensor.
+- Interval sampling 1 menit (60 detik), sehingga frekuensi sampling 1 sampel/menit dan Nyquist 0,5 cycles/minute.
+- Filter yang disediakan: moving average 15 titik (MA15), moving average 61 titik (MA61), dan Gaussian sigma 10 sampel (radius 40).
+- Ekstensi tepi konvolusi untuk filter interaktif menggunakan odd-symmetric extension.
+- FFT interaktif menggunakan linear detrending, periodic Hann window, dan one-sided real FFT.
+- SNR proxy dihitung sebagai 10 log10(sum(filtered^2) / sum((raw-filtered)^2)). Ini bukan SNR fisik terukur karena tidak tersedia clean reference signal.
+- Puncak spektrum merupakan fitur temporal dan tidak dapat langsung ditafsirkan sebagai identifikasi senyawa kimia.
+- Dashboard tidak mengubah CSV sumber.
+
+===== G. RUN DASHBOARD =====
+@echo off
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+pause
+
+
