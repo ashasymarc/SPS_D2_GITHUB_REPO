@@ -53,7 +53,13 @@ pub fn idft(x: &[(f64,f64)]) -> Result<Vec<(f64,f64)>, &'static str> {
  #[test] fn convolution_manual(){close(&convolve_full(&[1.,2.,3.],&[1.,-1.,2.]).unwrap(),&[1.,1.,3.,1.,6.]);}
  #[test] fn impulse_identity(){close(&convolve_full(&[2.,-1.,4.],&[1.]).unwrap(),&[2.,-1.,4.]);}
  #[test] fn convolution_commutative(){close(&convolve_full(&[1.,2.],&[3.,4.,5.]).unwrap(),&convolve_full(&[3.,4.,5.],&[1.,2.]).unwrap());}
- #[test] fn fir_causal(){close(&fir_causal(&[1.,2.,3.],&[0.5,0.5]).unwrap(),&[0.5,1.5,2.5]);}
+ #[test]
+fn test_fir_causal() {
+    close(
+        &super::fir_causal(&[1., 2., 3.], &[0.5, 0.5]).unwrap(),
+        &[0.5, 1.5, 2.5]
+    );
+}
  #[test] fn dft_idft_roundtrip(){let x=[1.,0.,-1.,0.]; let y=idft(&dft(&x).unwrap()).unwrap(); close(&y.iter().map(|v|v.0).collect::<Vec<_>>(),&x); close(&y.iter().map(|v|v.1).collect::<Vec<_>>(),&[0.;4]);}
  #[test] fn parseval(){let x=[1.,2.,3.];let xenergy:f64=x.iter().map(|v|v*v).sum();let X=dft(&x).unwrap();let fenergy:f64=X.iter().map(|(a,b)|a*a+b*b).sum::<f64>()/x.len() as f64;assert!((xenergy-fenergy).abs()<1e-10);}
  #[test] fn empty_convolution(){assert!(convolve_full(&[],&[1.,2.]).unwrap().is_empty());}

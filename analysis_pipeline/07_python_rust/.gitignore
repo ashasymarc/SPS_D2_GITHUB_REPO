@@ -1,0 +1,14 @@
+# Rust build artifacts
+*.exe
+*.pdb
+target/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python virtual environment
+.venv/
+
+# Temporary files
+*.tmp
